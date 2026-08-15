@@ -1,3 +1,5 @@
+
+
 # Hackathon Challenge Description
 
 In this challenge, we train a Machine Learning Interatomic Potential (MLIP)
@@ -10,7 +12,8 @@ as 3BPA) sampled with Molecular Dynamics at a temperature of 300 Kelvin.
 For a detailed tutorial on how to train an MLIP model on such a dataset, see
 [this](https://github.com/instadeepai/mlip/blob/main/tutorials/model_training_tutorial.ipynb)
 Jupyter notebook provided with the mlip library. As explained in the notebook, one can
-then save a final model in a zip archive format supported by the library. Also
+then save a final model in a zip archive format supported by the library. Save it as
+`hackathon/model.zip` so that `evaluate.py` can load it. Also
 see the deep-dive tutorial 
 on [model training](https://instadeepai.github.io/mlip/user_guide/training.html) and
 on the [models](https://instadeepai.github.io/mlip/user_guide/models.html) 
